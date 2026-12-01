@@ -65289,68 +65289,6 @@
     "additional_owner_names": [],
     "enrichment_status": "UNENRICHED",
     "evidence_ids": [
-      "ev_bf97657bb48c72a6"
-    ],
-    "filer_entity": null,
-    "lead_id": "lead_unresolved_31zNT9HQX3CuMRtYwgv4-1",
-    "multi_owner_status": "SINGLE_OWNER",
-    "owner_count": 1,
-    "owner_name": "notice_of_sale against unidentified party",
-    "owner_type": "UNKNOWN",
-    "owners": [
-      {
-        "confidence": null,
-        "is_primary": true,
-        "name": "notice_of_sale against unidentified party",
-        "name_type": null,
-        "notes": null,
-        "resolution_status": "REVIEW_REQUIRED",
-        "role": "unresolved",
-        "source_field": null
-      }
-    ],
-    "parcel_resolution_status": "REVIEW_REQUIRED",
-    "primary_owner_name": "notice_of_sale against unidentified party",
-    "primary_parcel_id": null,
-    "review_reason": "document_body_debtor_not_extractable",
-    "signals": [
-      {
-        "aggregation_key": {
-          "canonical_doc_type": "notice_of_sale",
-          "parcel_id": null,
-          "signal_type": "Foreclosure Notice of Sale"
-        },
-        "canonical_doc_type": "notice_of_sale",
-        "count": 1,
-        "earliest_recorded_date": "2026-09-02",
-        "evidence_ids": [
-          "ev_bf97657bb48c72a6"
-        ],
-        "instrument_numbers": [
-          "31zNT9HQX3CuMRtYwgv4-1"
-        ],
-        "latest_recorded_date": "2026-09-02",
-        "recorded_date_range": [
-          "2026-09-02",
-          "2026-09-02"
-        ],
-        "signal_type": "Foreclosure Notice of Sale",
-        "source_ids": [
-          "legal_notices_column"
-        ],
-        "source_urls": [
-          "https://newyork.column.us/?id=31zNT9HQX3CuMRtYwgv4-1"
-        ]
-      }
-    ],
-    "source_ids": [
-      "legal_notices_column"
-    ]
-  },
-  {
-    "additional_owner_names": [],
-    "enrichment_status": "UNENRICHED",
-    "evidence_ids": [
       "ev_4c09fc8de7451658"
     ],
     "filer_entity": null,
@@ -65464,68 +65402,6 @@
         ],
         "source_urls": [
           "https://newyork.column.us/?id=31zNT9HQX3CuMRtYwgv4-3"
-        ]
-      }
-    ],
-    "source_ids": [
-      "legal_notices_column"
-    ]
-  },
-  {
-    "additional_owner_names": [],
-    "enrichment_status": "UNENRICHED",
-    "evidence_ids": [
-      "ev_9a7c3cd02b62b453"
-    ],
-    "filer_entity": null,
-    "lead_id": "lead_unresolved_5dXbpkaQazZP7lGBjHAm-2",
-    "multi_owner_status": "SINGLE_OWNER",
-    "owner_count": 1,
-    "owner_name": "notice_of_sale against unidentified party",
-    "owner_type": "UNKNOWN",
-    "owners": [
-      {
-        "confidence": null,
-        "is_primary": true,
-        "name": "notice_of_sale against unidentified party",
-        "name_type": null,
-        "notes": null,
-        "resolution_status": "REVIEW_REQUIRED",
-        "role": "unresolved",
-        "source_field": null
-      }
-    ],
-    "parcel_resolution_status": "REVIEW_REQUIRED",
-    "primary_owner_name": "notice_of_sale against unidentified party",
-    "primary_parcel_id": null,
-    "review_reason": "document_body_debtor_not_extractable",
-    "signals": [
-      {
-        "aggregation_key": {
-          "canonical_doc_type": "notice_of_sale",
-          "parcel_id": null,
-          "signal_type": "Foreclosure Notice of Sale"
-        },
-        "canonical_doc_type": "notice_of_sale",
-        "count": 1,
-        "earliest_recorded_date": "2026-09-02",
-        "evidence_ids": [
-          "ev_9a7c3cd02b62b453"
-        ],
-        "instrument_numbers": [
-          "5dXbpkaQazZP7lGBjHAm-2"
-        ],
-        "latest_recorded_date": "2026-09-02",
-        "recorded_date_range": [
-          "2026-09-02",
-          "2026-09-02"
-        ],
-        "signal_type": "Foreclosure Notice of Sale",
-        "source_ids": [
-          "legal_notices_column"
-        ],
-        "source_urls": [
-          "https://newyork.column.us/?id=5dXbpkaQazZP7lGBjHAm-2"
         ]
       }
     ],
@@ -79115,68 +78991,6 @@
     "additional_owner_names": [],
     "enrichment_status": "UNENRICHED",
     "evidence_ids": [
-      "ev_02fb5d656e9e1daf"
-    ],
-    "filer_entity": "SUPPLMENTAL SUMMONS",
-    "lead_id": "lead_unresolved_ak7SqghY2PXFjK9bjxPa-2",
-    "multi_owner_status": "SINGLE_OWNER",
-    "owner_count": 1,
-    "owner_name": "lis_pendens against unidentified party",
-    "owner_type": "UNKNOWN",
-    "owners": [
-      {
-        "confidence": null,
-        "is_primary": true,
-        "name": "lis_pendens against unidentified party",
-        "name_type": null,
-        "notes": null,
-        "resolution_status": "REVIEW_REQUIRED",
-        "role": "unresolved",
-        "source_field": null
-      }
-    ],
-    "parcel_resolution_status": "REVIEW_REQUIRED",
-    "primary_owner_name": "lis_pendens against unidentified party",
-    "primary_parcel_id": null,
-    "review_reason": "expected_debtor_name_type DF missing",
-    "signals": [
-      {
-        "aggregation_key": {
-          "canonical_doc_type": "lis_pendens",
-          "parcel_id": null,
-          "signal_type": "Lis Pendens"
-        },
-        "canonical_doc_type": "lis_pendens",
-        "count": 1,
-        "earliest_recorded_date": "2026-09-02",
-        "evidence_ids": [
-          "ev_02fb5d656e9e1daf"
-        ],
-        "instrument_numbers": [
-          "ak7SqghY2PXFjK9bjxPa-2"
-        ],
-        "latest_recorded_date": "2026-09-02",
-        "recorded_date_range": [
-          "2026-09-02",
-          "2026-09-02"
-        ],
-        "signal_type": "Lis Pendens",
-        "source_ids": [
-          "legal_notices_column"
-        ],
-        "source_urls": [
-          "https://newyork.column.us/?id=ak7SqghY2PXFjK9bjxPa-2"
-        ]
-      }
-    ],
-    "source_ids": [
-      "legal_notices_column"
-    ]
-  },
-  {
-    "additional_owner_names": [],
-    "enrichment_status": "UNENRICHED",
-    "evidence_ids": [
       "ev_e6f1cc15e09f11ea"
     ],
     "filer_entity": "SUPPLMENTAL SUMMONS",
@@ -79797,68 +79611,6 @@
     "additional_owner_names": [],
     "enrichment_status": "UNENRICHED",
     "evidence_ids": [
-      "ev_6e44ddac931077ac"
-    ],
-    "filer_entity": "COUNTY OF GREENE Lakeview Loan Servicing LLC",
-    "lead_id": "lead_unresolved_kqr5GCLiMV7FfCguYK8L-3",
-    "multi_owner_status": "SINGLE_OWNER",
-    "owner_count": 1,
-    "owner_name": "lis_pendens against unidentified party",
-    "owner_type": "UNKNOWN",
-    "owners": [
-      {
-        "confidence": null,
-        "is_primary": true,
-        "name": "lis_pendens against unidentified party",
-        "name_type": null,
-        "notes": null,
-        "resolution_status": "REVIEW_REQUIRED",
-        "role": "unresolved",
-        "source_field": null
-      }
-    ],
-    "parcel_resolution_status": "REVIEW_REQUIRED",
-    "primary_owner_name": "lis_pendens against unidentified party",
-    "primary_parcel_id": null,
-    "review_reason": "expected_debtor_name_type DF missing",
-    "signals": [
-      {
-        "aggregation_key": {
-          "canonical_doc_type": "lis_pendens",
-          "parcel_id": null,
-          "signal_type": "Lis Pendens"
-        },
-        "canonical_doc_type": "lis_pendens",
-        "count": 1,
-        "earliest_recorded_date": "2026-09-01",
-        "evidence_ids": [
-          "ev_6e44ddac931077ac"
-        ],
-        "instrument_numbers": [
-          "kqr5GCLiMV7FfCguYK8L-3"
-        ],
-        "latest_recorded_date": "2026-09-01",
-        "recorded_date_range": [
-          "2026-09-01",
-          "2026-09-01"
-        ],
-        "signal_type": "Lis Pendens",
-        "source_ids": [
-          "legal_notices_column"
-        ],
-        "source_urls": [
-          "https://newyork.column.us/?id=kqr5GCLiMV7FfCguYK8L-3"
-        ]
-      }
-    ],
-    "source_ids": [
-      "legal_notices_column"
-    ]
-  },
-  {
-    "additional_owner_names": [],
-    "enrichment_status": "UNENRICHED",
-    "evidence_ids": [
       "ev_153d03a4d37673d1"
     ],
     "filer_entity": null,
@@ -80096,68 +79848,6 @@
         ],
         "source_urls": [
           "https://newyork.column.us/?id=l2SLtYkgf6jcLRcxllN9-3"
-        ]
-      }
-    ],
-    "source_ids": [
-      "legal_notices_column"
-    ]
-  },
-  {
-    "additional_owner_names": [],
-    "enrichment_status": "UNENRICHED",
-    "evidence_ids": [
-      "ev_1cf458e2bb31ab06"
-    ],
-    "filer_entity": null,
-    "lead_id": "lead_unresolved_y8PSXzeSmdLF0wYnwn32-1",
-    "multi_owner_status": "SINGLE_OWNER",
-    "owner_count": 1,
-    "owner_name": "notice_of_sale against unidentified party",
-    "owner_type": "UNKNOWN",
-    "owners": [
-      {
-        "confidence": null,
-        "is_primary": true,
-        "name": "notice_of_sale against unidentified party",
-        "name_type": null,
-        "notes": null,
-        "resolution_status": "REVIEW_REQUIRED",
-        "role": "unresolved",
-        "source_field": null
-      }
-    ],
-    "parcel_resolution_status": "REVIEW_REQUIRED",
-    "primary_owner_name": "notice_of_sale against unidentified party",
-    "primary_parcel_id": null,
-    "review_reason": "document_body_debtor_not_extractable",
-    "signals": [
-      {
-        "aggregation_key": {
-          "canonical_doc_type": "notice_of_sale",
-          "parcel_id": null,
-          "signal_type": "Foreclosure Notice of Sale"
-        },
-        "canonical_doc_type": "notice_of_sale",
-        "count": 1,
-        "earliest_recorded_date": "2026-09-02",
-        "evidence_ids": [
-          "ev_1cf458e2bb31ab06"
-        ],
-        "instrument_numbers": [
-          "y8PSXzeSmdLF0wYnwn32-1"
-        ],
-        "latest_recorded_date": "2026-09-02",
-        "recorded_date_range": [
-          "2026-09-02",
-          "2026-09-02"
-        ],
-        "signal_type": "Foreclosure Notice of Sale",
-        "source_ids": [
-          "legal_notices_column"
-        ],
-        "source_urls": [
-          "https://newyork.column.us/?id=y8PSXzeSmdLF0wYnwn32-1"
         ]
       }
     ],
