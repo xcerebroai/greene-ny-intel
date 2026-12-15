@@ -65413,68 +65413,6 @@
     "additional_owner_names": [],
     "enrichment_status": "UNENRICHED",
     "evidence_ids": [
-      "ev_180e77baffcd1ad2"
-    ],
-    "filer_entity": null,
-    "lead_id": "lead_unresolved_31zNT9HQX3CuMRtYwgv4-3",
-    "multi_owner_status": "SINGLE_OWNER",
-    "owner_count": 1,
-    "owner_name": "notice_of_sale against unidentified party",
-    "owner_type": "UNKNOWN",
-    "owners": [
-      {
-        "confidence": null,
-        "is_primary": true,
-        "name": "notice_of_sale against unidentified party",
-        "name_type": null,
-        "notes": null,
-        "resolution_status": "REVIEW_REQUIRED",
-        "role": "unresolved",
-        "source_field": null
-      }
-    ],
-    "parcel_resolution_status": "REVIEW_REQUIRED",
-    "primary_owner_name": "notice_of_sale against unidentified party",
-    "primary_parcel_id": null,
-    "review_reason": "document_body_debtor_not_extractable",
-    "signals": [
-      {
-        "aggregation_key": {
-          "canonical_doc_type": "notice_of_sale",
-          "parcel_id": null,
-          "signal_type": "Foreclosure Notice of Sale"
-        },
-        "canonical_doc_type": "notice_of_sale",
-        "count": 1,
-        "earliest_recorded_date": "2026-09-16",
-        "evidence_ids": [
-          "ev_180e77baffcd1ad2"
-        ],
-        "instrument_numbers": [
-          "31zNT9HQX3CuMRtYwgv4-3"
-        ],
-        "latest_recorded_date": "2026-09-16",
-        "recorded_date_range": [
-          "2026-09-16",
-          "2026-09-16"
-        ],
-        "signal_type": "Foreclosure Notice of Sale",
-        "source_ids": [
-          "legal_notices_column"
-        ],
-        "source_urls": [
-          "https://newyork.column.us/?id=31zNT9HQX3CuMRtYwgv4-3"
-        ]
-      }
-    ],
-    "source_ids": [
-      "legal_notices_column"
-    ]
-  },
-  {
-    "additional_owner_names": [],
-    "enrichment_status": "UNENRICHED",
-    "evidence_ids": [
       "ev_0189314a5a6d52fe"
     ],
     "filer_entity": null,
@@ -79177,19 +79115,19 @@
     "additional_owner_names": [],
     "enrichment_status": "UNENRICHED",
     "evidence_ids": [
-      "ev_0d9bba602907513f"
+      "ev_76f8708052a90e01"
     ],
-    "filer_entity": null,
-    "lead_id": "lead_unresolved_y8PSXzeSmdLF0wYnwn32-3",
+    "filer_entity": "PLANET HOME LENDING, LLC",
+    "lead_id": "lead_unresolved_lK4nWPTkwQv1OaaoYFng-0",
     "multi_owner_status": "SINGLE_OWNER",
     "owner_count": 1,
-    "owner_name": "notice_of_sale against unidentified party",
+    "owner_name": "lis_pendens against unidentified party",
     "owner_type": "UNKNOWN",
     "owners": [
       {
         "confidence": null,
         "is_primary": true,
-        "name": "notice_of_sale against unidentified party",
+        "name": "lis_pendens against unidentified party",
         "name_type": null,
         "notes": null,
         "resolution_status": "REVIEW_REQUIRED",
@@ -79198,36 +79136,36 @@
       }
     ],
     "parcel_resolution_status": "REVIEW_REQUIRED",
-    "primary_owner_name": "notice_of_sale against unidentified party",
+    "primary_owner_name": "lis_pendens against unidentified party",
     "primary_parcel_id": null,
-    "review_reason": "document_body_debtor_not_extractable",
+    "review_reason": "expected_debtor_name_type DF missing",
     "signals": [
       {
         "aggregation_key": {
-          "canonical_doc_type": "notice_of_sale",
+          "canonical_doc_type": "lis_pendens",
           "parcel_id": null,
-          "signal_type": "Foreclosure Notice of Sale"
+          "signal_type": "Lis Pendens"
         },
-        "canonical_doc_type": "notice_of_sale",
+        "canonical_doc_type": "lis_pendens",
         "count": 1,
-        "earliest_recorded_date": "2026-09-16",
+        "earliest_recorded_date": "2026-12-15",
         "evidence_ids": [
-          "ev_0d9bba602907513f"
+          "ev_76f8708052a90e01"
         ],
         "instrument_numbers": [
-          "y8PSXzeSmdLF0wYnwn32-3"
+          "lK4nWPTkwQv1OaaoYFng-0"
         ],
-        "latest_recorded_date": "2026-09-16",
+        "latest_recorded_date": "2026-12-15",
         "recorded_date_range": [
-          "2026-09-16",
-          "2026-09-16"
+          "2026-12-15",
+          "2026-12-15"
         ],
-        "signal_type": "Foreclosure Notice of Sale",
+        "signal_type": "Lis Pendens",
         "source_ids": [
           "legal_notices_column"
         ],
         "source_urls": [
-          "https://newyork.column.us/?id=y8PSXzeSmdLF0wYnwn32-3"
+          "https://newyork.column.us/?id=lK4nWPTkwQv1OaaoYFng-0"
         ]
       }
     ],
