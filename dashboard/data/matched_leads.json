@@ -74341,10 +74341,10 @@
     "additional_owner_names": [],
     "enrichment_status": "UNENRICHED",
     "evidence_ids": [
-      "ev_e84055cb1768c19e"
+      "ev_06de35c7d410399f"
     ],
     "filer_entity": null,
-    "lead_id": "lead_unresolved_CXMyyuBVQgYSO1k07zCF-0",
+    "lead_id": "lead_unresolved_B0w5tu8yxeXew8ttIjM2-2",
     "multi_owner_status": "SINGLE_OWNER",
     "owner_count": 1,
     "owner_name": "notice_of_sale against unidentified party",
@@ -74374,24 +74374,24 @@
         },
         "canonical_doc_type": "notice_of_sale",
         "count": 1,
-        "earliest_recorded_date": "2026-09-17",
+        "earliest_recorded_date": "2026-12-16",
         "evidence_ids": [
-          "ev_e84055cb1768c19e"
+          "ev_06de35c7d410399f"
         ],
         "instrument_numbers": [
-          "CXMyyuBVQgYSO1k07zCF-0"
+          "B0w5tu8yxeXew8ttIjM2-2"
         ],
-        "latest_recorded_date": "2026-09-17",
+        "latest_recorded_date": "2026-12-16",
         "recorded_date_range": [
-          "2026-09-17",
-          "2026-09-17"
+          "2026-12-16",
+          "2026-12-16"
         ],
         "signal_type": "Foreclosure Notice of Sale",
         "source_ids": [
           "legal_notices_column"
         ],
         "source_urls": [
-          "https://newyork.column.us/?id=CXMyyuBVQgYSO1k07zCF-0"
+          "https://newyork.column.us/?id=B0w5tu8yxeXew8ttIjM2-2"
         ]
       }
     ],
@@ -74961,57 +74961,57 @@
     "additional_owner_names": [],
     "enrichment_status": "UNENRICHED",
     "evidence_ids": [
-      "ev_23a34e7a249aff0f"
+      "ev_bf8e7d9308f2bbbf"
     ],
-    "filer_entity": null,
-    "lead_id": "lead_unresolved_Ku7E2ZnHG3iJPJk4rZSv-1",
+    "filer_entity": "SUMMONS",
+    "lead_id": "lead_unresolved_K3wOYO5fVIqt7yBGz4L2-3",
     "multi_owner_status": "SINGLE_OWNER",
     "owner_count": 1,
-    "owner_name": "Estate of Salvatore J. Tornabene",
-    "owner_type": "ESTATE",
+    "owner_name": "lis_pendens against unidentified party",
+    "owner_type": "UNKNOWN",
     "owners": [
       {
         "confidence": null,
         "is_primary": true,
-        "name": "Estate of Salvatore J. Tornabene",
+        "name": "lis_pendens against unidentified party",
         "name_type": null,
         "notes": null,
-        "resolution_status": "RESOLVED",
-        "role": "debtor",
-        "source_field": "document_body"
+        "resolution_status": "REVIEW_REQUIRED",
+        "role": "unresolved",
+        "source_field": null
       }
     ],
-    "parcel_resolution_status": "UNRESOLVED",
-    "primary_owner_name": "Estate of Salvatore J. Tornabene",
+    "parcel_resolution_status": "REVIEW_REQUIRED",
+    "primary_owner_name": "lis_pendens against unidentified party",
     "primary_parcel_id": null,
-    "review_reason": null,
+    "review_reason": "expected_debtor_name_type DF missing",
     "signals": [
       {
         "aggregation_key": {
-          "canonical_doc_type": "letters_of_administration",
+          "canonical_doc_type": "lis_pendens",
           "parcel_id": null,
-          "signal_type": "Letters of Administration"
+          "signal_type": "Lis Pendens"
         },
-        "canonical_doc_type": "letters_of_administration",
+        "canonical_doc_type": "lis_pendens",
         "count": 1,
-        "earliest_recorded_date": "2026-09-17",
+        "earliest_recorded_date": "2026-12-16",
         "evidence_ids": [
-          "ev_23a34e7a249aff0f"
+          "ev_bf8e7d9308f2bbbf"
         ],
         "instrument_numbers": [
-          "Ku7E2ZnHG3iJPJk4rZSv-1"
+          "K3wOYO5fVIqt7yBGz4L2-3"
         ],
-        "latest_recorded_date": "2026-09-17",
+        "latest_recorded_date": "2026-12-16",
         "recorded_date_range": [
-          "2026-09-17",
-          "2026-09-17"
+          "2026-12-16",
+          "2026-12-16"
         ],
-        "signal_type": "Letters of Administration",
+        "signal_type": "Lis Pendens",
         "source_ids": [
           "legal_notices_column"
         ],
         "source_urls": [
-          "https://newyork.column.us/?id=Ku7E2ZnHG3iJPJk4rZSv-1"
+          "https://newyork.column.us/?id=K3wOYO5fVIqt7yBGz4L2-3"
         ]
       }
     ],
