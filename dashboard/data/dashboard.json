@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-16T05:05:47Z",
+  "generated_at": "2026-12-23T17:58:51Z",
   "build_label": "SOURCE_LIMITED",
   "build_label_reason": "Three PRIMARY event sources are live (AAR tax-foreclosure auction, Treasurer Annual Petition & Notice of Foreclosure PDF, Column legal notices) — 634 tax-foreclosure-notice + 1 foreclosure-notice-of-sale signals. SearchIQS clerk land records, NYSCEF Supreme + Surrogate, WebSurrogate, and WebCivil Supreme were probed 2026-05-25 with stealth chromium + playwright-stealth (same combo that broke Smith TX publicsearch.us): landing pages render, but every actionable request (guest-login click, search submit, follow-on nav) fires Cloudflare Managed Challenge (cType=managed, _cf_chl_opt) which did NOT auto-resolve in 40–60 s polls across cold + warmed sessions. Stealth empirically ruled out; punch-listed for an operator-supplied cf_clearance cookie + session-cookie pair (see runs/greene_ny/recon/stealth_recon_2026-05-25.md).",
   "mode": "production",
   "county": "Greene County",
   "state": "NY",
   "semantic_verdict": "DEPLOY_OK",
-  "lead_total": 1265,
+  "lead_total": 1261,
   "event_source_counts": {
     "tax_foreclosure_petition": 1089,
-    "legal_notices_column": 40,
+    "legal_notices_column": 36,
     "tax_foreclosure_auction": 136
   },
   "per_source_raw_records": {
     "tax_foreclosure_auction": 136,
     "tax_foreclosure_petition": 1275,
-    "legal_notices_column": 40
+    "legal_notices_column": 36
   },
   "owner_source_policy": "Owners attached downstream as enrichment from parcel_master via PRINT_KEY join. §17 keeps its honest owner-from-document routing (parties=[] on AAR rows; parties=[defendant] on Treasurer petition + Column notices). Owner is NEVER relabeled §17-resolved if §17 didn't resolve it from the source document.",
   "enrichment_breakdown": {
     "ENRICHED": 1175,
-    "UNENRICHED": 90
+    "UNENRICHED": 86
   },
   "seam_enrichment_breakdown": {
     "ENRICHED": 1039,
-    "UNENRICHED": 226
+    "UNENRICHED": 222
   },
   "owner_source_counts": {
-    "section_17": 1088,
-    "unresolved": 41,
+    "section_17": 1087,
+    "unresolved": 38,
     "parcel_master": 136
   },
   "enrichment_join_method_counts": {
     "parcel_id": 1039,
-    "none": 90,
+    "none": 86,
     "print_key": 136
   },
   "pattern_counts": {
-    "estate": 2,
-    "foreclosure": 38,
+    "estate": 1,
+    "foreclosure": 35,
     "tax": 1411
   },
   "attribute_counts": {
@@ -47,19 +47,19 @@
     "out_of_state": 158
   },
   "stack_depth_distribution": {
-    "1": 1104,
+    "1": 1100,
     "2": 137,
     "3": 23,
     "4": 1
   },
   "score_tier_distribution": {
     "Hot": 24,
-    "Low": 5,
-    "Strong": 145,
-    "Workable": 1091
+    "Low": 6,
+    "Strong": 144,
+    "Workable": 1087
   },
   "deal_path_distribution": {
-    "wholesale": 1265
+    "wholesale": 1261
   },
   "records": [
     {
@@ -49624,7 +49624,7 @@
     },
     {
       "lead_id": "lead_unresolved_233zlc4A95C9n4y2XNTH-0",
-      "scored_lead_id": "scored_7903360ac4a277cb",
+      "scored_lead_id": "scored_af7b1fca587303b0",
       "canonical_doc_types": [
         "notice_of_sale"
       ],
@@ -49638,8 +49638,8 @@
       "display_owner_mailing_city": "",
       "display_owner_mailing_state": "",
       "display_owner_mailing_zip": "",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -49803,54 +49803,6 @@
         "ev_54de601b0ff42a15"
       ],
       "primary_event_date": "2026-12-11",
-      "review_flags": [
-        "parcel_resolution_review_required",
-        "matched_lead_review_reason:document_body_debtor_not_extractable"
-      ],
-      "seam_enrichment_status": "UNENRICHED",
-      "row_enrichment_status": "UNENRICHED",
-      "row_enrichment_join_method": "none",
-      "event_source": "legal_notices_column",
-      "owner_source": "unresolved",
-      "enrichment_source": "none"
-    },
-    {
-      "lead_id": "lead_unresolved_6xOlXxu4WdeNOHFAfbPY-3",
-      "scored_lead_id": "scored_5f5b027030467e07",
-      "canonical_doc_types": [
-        "notice_of_sale"
-      ],
-      "primary_parcel_id": null,
-      "tax_map": null,
-      "display_address": "",
-      "display_owner": "Unknown",
-      "display_owner_source": "unresolved",
-      "display_owner_section17_raw": "notice_of_sale against unidentified party",
-      "display_owner_mailing_address": "",
-      "display_owner_mailing_city": "",
-      "display_owner_mailing_state": "",
-      "display_owner_mailing_zip": "",
-      "display_score": 60,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "foreclosure"
-      ],
-      "display_pattern_set": [
-        "foreclosure"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_year_built": null,
-      "display_property_use": null,
-      "stack_depth": 1,
-      "evidence_ids": [
-        "ev_0189314a5a6d52fe"
-      ],
-      "primary_event_date": "2026-09-18",
       "review_flags": [
         "parcel_resolution_review_required",
         "matched_lead_review_reason:document_body_debtor_not_extractable"
@@ -56775,8 +56727,8 @@
       "enrichment_source": "none"
     },
     {
-      "lead_id": "lead_unresolved_CXMyyuBVQgYSO1k07zCF-1",
-      "scored_lead_id": "scored_31791433af2fb7e4",
+      "lead_id": "lead_unresolved_B0w5tu8yxeXew8ttIjM2-3",
+      "scored_lead_id": "scored_16e98e07e167c545",
       "canonical_doc_types": [
         "notice_of_sale"
       ],
@@ -56790,8 +56742,8 @@
       "display_owner_mailing_city": "",
       "display_owner_mailing_state": "",
       "display_owner_mailing_zip": "",
-      "display_score": 60,
-      "display_tier": "Workable",
+      "display_score": 65,
+      "display_tier": "Strong",
       "display_patterns": [
         "foreclosure"
       ],
@@ -56808,9 +56760,9 @@
       "display_property_use": null,
       "stack_depth": 1,
       "evidence_ids": [
-        "ev_a31fb0490bd2efc8"
+        "ev_35a034704ec236d4"
       ],
-      "primary_event_date": "2026-09-24",
+      "primary_event_date": "2026-12-23",
       "review_flags": [
         "parcel_resolution_review_required",
         "matched_lead_review_reason:document_body_debtor_not_extractable"
@@ -56955,54 +56907,6 @@
         "ev_d5705d817fbddd8f"
       ],
       "primary_event_date": "2026-10-16",
-      "review_flags": [
-        "parcel_resolution_review_required",
-        "matched_lead_review_reason:document_body_debtor_not_extractable"
-      ],
-      "seam_enrichment_status": "UNENRICHED",
-      "row_enrichment_status": "UNENRICHED",
-      "row_enrichment_join_method": "none",
-      "event_source": "legal_notices_column",
-      "owner_source": "unresolved",
-      "enrichment_source": "none"
-    },
-    {
-      "lead_id": "lead_unresolved_JabiSyHdHuHLQ4kbcSUp-2",
-      "scored_lead_id": "scored_6feab94c72796092",
-      "canonical_doc_types": [
-        "notice_of_sale"
-      ],
-      "primary_parcel_id": null,
-      "tax_map": null,
-      "display_address": "",
-      "display_owner": "Unknown",
-      "display_owner_source": "unresolved",
-      "display_owner_section17_raw": "notice_of_sale against unidentified party",
-      "display_owner_mailing_address": "",
-      "display_owner_mailing_city": "",
-      "display_owner_mailing_state": "",
-      "display_owner_mailing_zip": "",
-      "display_score": 60,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "foreclosure"
-      ],
-      "display_pattern_set": [
-        "foreclosure"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_year_built": null,
-      "display_property_use": null,
-      "stack_depth": 1,
-      "evidence_ids": [
-        "ev_b8a29f632f90ec4c"
-      ],
-      "primary_event_date": "2026-09-18",
       "review_flags": [
         "parcel_resolution_review_required",
         "matched_lead_review_reason:document_body_debtor_not_extractable"
@@ -57255,51 +57159,6 @@
       "enrichment_source": "none"
     },
     {
-      "lead_id": "lead_unresolved_Ku7E2ZnHG3iJPJk4rZSv-2",
-      "scored_lead_id": "scored_a34e5f4b7c09d280",
-      "canonical_doc_types": [
-        "letters_of_administration"
-      ],
-      "primary_parcel_id": null,
-      "tax_map": null,
-      "display_address": "",
-      "display_owner": "Estate of Salvatore J. Tornabene",
-      "display_owner_source": "section_17",
-      "display_owner_section17_raw": "Estate of Salvatore J. Tornabene",
-      "display_owner_mailing_address": "",
-      "display_owner_mailing_city": "",
-      "display_owner_mailing_state": "",
-      "display_owner_mailing_zip": "",
-      "display_score": 55,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "estate"
-      ],
-      "display_pattern_set": [
-        "estate"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_lead_status": "APPROVED_FOR_DASHBOARD",
-      "display_assessed_value": null,
-      "display_year_built": null,
-      "display_property_use": null,
-      "stack_depth": 1,
-      "evidence_ids": [
-        "ev_82b41eee960cf585"
-      ],
-      "primary_event_date": "2026-09-24",
-      "review_flags": [],
-      "seam_enrichment_status": "UNENRICHED",
-      "row_enrichment_status": "UNENRICHED",
-      "row_enrichment_join_method": "none",
-      "event_source": "legal_notices_column",
-      "owner_source": "section_17",
-      "enrichment_source": "none"
-    },
-    {
       "lead_id": "lead_unresolved_Ku7E2ZnHG3iJPJk4rZSv-3",
       "scored_lead_id": "scored_1e8aadd0e2a25816",
       "canonical_doc_types": [
@@ -57342,54 +57201,6 @@
       "row_enrichment_join_method": "none",
       "event_source": "legal_notices_column",
       "owner_source": "section_17",
-      "enrichment_source": "none"
-    },
-    {
-      "lead_id": "lead_unresolved_Ps3eUwAOMdEBAZngMdpY-0",
-      "scored_lead_id": "scored_b1a534fc6b5c4987",
-      "canonical_doc_types": [
-        "notice_of_sale"
-      ],
-      "primary_parcel_id": null,
-      "tax_map": null,
-      "display_address": "",
-      "display_owner": "Unknown",
-      "display_owner_source": "unresolved",
-      "display_owner_section17_raw": "notice_of_sale against unidentified party",
-      "display_owner_mailing_address": "",
-      "display_owner_mailing_city": "",
-      "display_owner_mailing_state": "",
-      "display_owner_mailing_zip": "",
-      "display_score": 60,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "foreclosure"
-      ],
-      "display_pattern_set": [
-        "foreclosure"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_year_built": null,
-      "display_property_use": null,
-      "stack_depth": 1,
-      "evidence_ids": [
-        "ev_6d8902ad15075db1"
-      ],
-      "primary_event_date": "2026-09-23",
-      "review_flags": [
-        "parcel_resolution_review_required",
-        "matched_lead_review_reason:document_body_debtor_not_extractable"
-      ],
-      "seam_enrichment_status": "UNENRICHED",
-      "row_enrichment_status": "UNENRICHED",
-      "row_enrichment_join_method": "none",
-      "event_source": "legal_notices_column",
-      "owner_source": "unresolved",
       "enrichment_source": "none"
     },
     {
@@ -59941,7 +59752,7 @@
     },
     {
       "lead_id": "lead_unresolved_ZZOZfQPZuqIViSsW48yW-3",
-      "scored_lead_id": "scored_2dd28e86eecd09ec",
+      "scored_lead_id": "scored_47b79216f14e77ce",
       "canonical_doc_types": [
         "notice_of_sale"
       ],
@@ -59955,8 +59766,8 @@
       "display_owner_mailing_city": "",
       "display_owner_mailing_state": "",
       "display_owner_mailing_zip": "",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -60180,54 +59991,6 @@
       "enrichment_source": "none"
     },
     {
-      "lead_id": "lead_unresolved_l2SLtYkgf6jcLRcxllN9-2",
-      "scored_lead_id": "scored_28151c4a5986c897",
-      "canonical_doc_types": [
-        "notice_of_sale"
-      ],
-      "primary_parcel_id": null,
-      "tax_map": null,
-      "display_address": "",
-      "display_owner": "Unknown",
-      "display_owner_source": "unresolved",
-      "display_owner_section17_raw": "notice_of_sale against unidentified party",
-      "display_owner_mailing_address": "",
-      "display_owner_mailing_city": "",
-      "display_owner_mailing_state": "",
-      "display_owner_mailing_zip": "",
-      "display_score": 60,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "foreclosure"
-      ],
-      "display_pattern_set": [
-        "foreclosure"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_year_built": null,
-      "display_property_use": null,
-      "stack_depth": 1,
-      "evidence_ids": [
-        "ev_4cb8bfaf737ac9c0"
-      ],
-      "primary_event_date": "2026-09-22",
-      "review_flags": [
-        "parcel_resolution_review_required",
-        "matched_lead_review_reason:document_body_debtor_not_extractable"
-      ],
-      "seam_enrichment_status": "UNENRICHED",
-      "row_enrichment_status": "UNENRICHED",
-      "row_enrichment_join_method": "none",
-      "event_source": "legal_notices_column",
-      "owner_source": "unresolved",
-      "enrichment_source": "none"
-    },
-    {
       "lead_id": "lead_unresolved_l2SLtYkgf6jcLRcxllN9-3",
       "scored_lead_id": "scored_8721665e23bb3238",
       "canonical_doc_types": [
@@ -60312,6 +60075,54 @@
         "ev_76f8708052a90e01"
       ],
       "primary_event_date": "2026-12-15",
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:expected_debtor_name_type DF missing"
+      ],
+      "seam_enrichment_status": "UNENRICHED",
+      "row_enrichment_status": "UNENRICHED",
+      "row_enrichment_join_method": "none",
+      "event_source": "legal_notices_column",
+      "owner_source": "unresolved",
+      "enrichment_source": "none"
+    },
+    {
+      "lead_id": "lead_unresolved_lK4nWPTkwQv1OaaoYFng-1",
+      "scored_lead_id": "scored_904fe40a6013269b",
+      "canonical_doc_types": [
+        "lis_pendens"
+      ],
+      "primary_parcel_id": null,
+      "tax_map": null,
+      "display_address": "",
+      "display_owner": "Unknown",
+      "display_owner_source": "unresolved",
+      "display_owner_section17_raw": "lis_pendens against unidentified party",
+      "display_owner_mailing_address": "",
+      "display_owner_mailing_city": "",
+      "display_owner_mailing_state": "",
+      "display_owner_mailing_zip": "",
+      "display_score": 40,
+      "display_tier": "Low",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_year_built": null,
+      "display_property_use": null,
+      "stack_depth": 1,
+      "evidence_ids": [
+        "ev_7a8a043c76b1a02f"
+      ],
+      "primary_event_date": "2026-12-22",
       "review_flags": [
         "parcel_resolution_review_required",
         "matched_lead_review_reason:expected_debtor_name_type DF missing"
